@@ -1,1 +1,44 @@
-<form action="mailto:jonitaziona@gmail.com" method="post" enctype="text/plain">
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - JONITA TECHSPACE</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 30px 15px;
+      color: #222;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+    }
+    h1 { color: #123b70; }
+    a { color: #0759b5; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Contactez-nous</h1>
+    <p>Vous avez une question ou une suggestion ? Contactez-nous.</p>
+
+    <h3>Adresse e-mail</h3>
+    <p>
+      <a href="mailto:jonitaziona@gmail.com">
+        jonitaziona@gmail.com
+      </a>
+    </p>
+
+    <p>Nous vous répondrons dès que possible.</p>
+
+    <a href="index.html">Retour à l'accueil</a>
+  </div>
+</body>
+</html>
