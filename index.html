@@ -5,251 +5,76 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#07152d">
-<meta name="description" content="JONITA TECHSPACE - Actualités, technologie, intelligence artificielle, science et innovation.">
+<meta name="description" content="JONITA TECHSPACE - Technology, science and innovation.">
 <title>JONITA | TECHSPACE</title>
 
 <style>
 :root{
- --navy:#07152d;
- --blue:#0879c9;
- --cyan:#43c5ff;
- --light:#f3f6fb;
- --white:#fff;
- --text:#17243b;
- --muted:#718096;
- --border:#e1e8f0;
+--navy:#07152d;--blue:#0879c9;--cyan:#43c5ff;
+--light:#f3f6fb;--white:#fff;--text:#17243b;
+--muted:#718096;--border:#e1e8f0;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
- font-family:Arial,Helvetica,sans-serif;
- background:var(--light);
- color:var(--text);
- line-height:1.6;
-}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--light);color:var(--text);line-height:1.6}
 a{color:inherit;text-decoration:none}
-button,input{font:inherit}
+button,input,select{font:inherit}
 button{cursor:pointer}
-header{
- background:var(--navy);
- color:white;
- padding:16px 5%;
- display:flex;
- justify-content:space-between;
- align-items:center;
- gap:15px;
- flex-wrap:wrap;
-}
-.logo{
- font-size:23px;
- font-weight:800;
- color:var(--cyan);
-}
+header{background:var(--navy);color:white;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:23px;font-weight:800;color:var(--cyan)}
 .logo span{color:white}
-nav{display:flex;gap:17px;flex-wrap:wrap}
+nav{display:flex;gap:17px;flex-wrap:wrap;align-items:center}
 nav a{font-size:14px;color:white}
 nav a:hover{color:var(--cyan)}
-.hero{
- min-height:310px;
- padding:55px 7%;
- color:white;
- background:
- linear-gradient(90deg,rgba(4,17,40,.96),rgba(4,17,40,.55)),
- url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=85')
- center/cover;
- display:flex;
- align-items:center;
-}
+#language{padding:9px;border-radius:7px;border:1px solid #526176;background:#102849;color:white}
+.hero{min-height:310px;padding:55px 7%;color:white;background:linear-gradient(90deg,rgba(4,17,40,.96),rgba(4,17,40,.55)),url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=85') center/cover;display:flex;align-items:center}
 .hero-content{max-width:780px}
-.hero-label{
- color:var(--cyan);
- font-size:12px;
- font-weight:bold;
- letter-spacing:2px;
-}
-.hero h1{
- font-size:clamp(30px,5vw,48px);
- line-height:1.15;
- margin:15px 0;
-}
+.hero-label{color:var(--cyan);font-size:12px;font-weight:bold;letter-spacing:2px}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:15px 0}
 .hero p{max-width:650px;color:#e0e9f5}
-.primary{
- display:inline-block;
- background:var(--blue);
- color:white;
- padding:12px 20px;
- border:0;
- border-radius:7px;
- margin-top:20px;
- font-weight:bold;
-}
-.primary:hover{background:#0565a8}
+.primary{display:inline-block;background:var(--blue);color:white;padding:12px 20px;border:0;border-radius:7px;margin-top:20px;font-weight:bold}
 main{max-width:1180px;margin:auto;padding:32px 18px}
 .section-title{margin-bottom:18px}
 .section-title h2{font-size:25px;color:var(--navy)}
 .section-title p{color:var(--muted);font-size:14px}
-.toolbar{
- display:flex;
- gap:10px;
- flex-wrap:wrap;
- margin:18px 0;
-}
-.toolbar input{
- flex:1;
- min-width:190px;
- padding:12px;
- border:1px solid var(--border);
- border-radius:7px;
- background:white;
- outline:none;
-}
-.toolbar input:focus{border-color:var(--blue)}
-.toolbar button{
- border:0;
- padding:11px 16px;
- border-radius:7px;
- background:var(--blue);
- color:white;
-}
-.toolbar button.secondary{background:#e4edf7;color:var(--navy)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.toolbar input{flex:1;min-width:190px;padding:12px;border:1px solid var(--border);border-radius:7px;background:white}
+.toolbar button{border:0;padding:11px 16px;border-radius:7px;background:var(--blue);color:white}
 .status{font-size:13px;color:var(--muted);margin-bottom:12px}
-.categories{
- display:flex;
- gap:8px;
- flex-wrap:wrap;
- margin:15px 0;
-}
-.categories button{
- border:1px solid var(--border);
- background:white;
- color:var(--text);
- border-radius:20px;
- padding:7px 13px;
- font-size:12px;
-}
-.categories button.active{
- background:var(--navy);
- color:white;
- border-color:var(--navy);
-}
-.options{
- display:flex;
- gap:18px;
- flex-wrap:wrap;
- margin:15px 0 22px;
- font-size:13px;
-}
+.categories{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}
+.categories button{border:1px solid var(--border);background:white;color:var(--text);border-radius:20px;padding:7px 13px;font-size:12px}
+.categories button.active{background:var(--navy);color:white}
+.options{display:flex;gap:18px;flex-wrap:wrap;margin:15px 0 22px;font-size:13px}
 .options label{display:flex;align-items:center;gap:7px}
-.news-grid{
- display:grid;
- grid-template-columns:repeat(2,minmax(0,1fr));
- gap:18px;
-}
-.card{
- background:white;
- border-radius:12px;
- overflow:hidden;
- border:1px solid var(--border);
- box-shadow:0 3px 12px #10294c0c;
- display:flex;
- flex-direction:column;
-}
-.card img{
- width:100%;
- height:205px;
- object-fit:cover;
- background:#dce7f2;
-}
+.news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:white;border-radius:12px;overflow:hidden;border:1px solid var(--border);box-shadow:0 3px 12px #10294c0c;display:flex;flex-direction:column}
+.card img{width:100%;height:205px;object-fit:cover;background:#dce7f2}
 .card-body{padding:17px;display:flex;flex-direction:column;flex:1}
-.meta{
- display:flex;
- justify-content:space-between;
- gap:8px;
- flex-wrap:wrap;
- font-size:11px;
- color:var(--muted);
- margin-bottom:9px;
-}
+.meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-bottom:9px}
 .tag{color:var(--blue);font-weight:bold}
 .card h3{font-size:17px;line-height:1.4;margin-bottom:10px}
 .card p{font-size:13px;color:#526176}
-.read-link{
- display:inline-block;
- margin-top:auto;
- padding-top:15px;
- color:var(--blue);
- font-weight:bold;
- font-size:13px;
-}
-.read-link:hover{text-decoration:underline}
-.empty{
- background:white;
- border:1px solid var(--border);
- border-radius:10px;
- padding:25px;
- text-align:center;
- grid-column:1/-1;
- color:var(--muted);
-}
-.loader{
- padding:25px;
- text-align:center;
- grid-column:1/-1;
- color:var(--blue);
-}
-.domains{
- display:grid;
- grid-template-columns:repeat(4,1fr);
- gap:12px;
-}
-.domain{
- background:white;
- border:1px solid var(--border);
- border-radius:9px;
- padding:17px 10px;
- text-align:center;
- font-weight:bold;
- font-size:14px;
-}
+.read-link{display:inline-block;margin-top:auto;padding-top:15px;color:var(--blue);font-weight:bold;font-size:13px}
+.empty,.loader{background:white;border:1px solid var(--border);border-radius:10px;padding:25px;text-align:center;grid-column:1/-1;color:var(--muted)}
+.domains{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.domain{background:white;border:1px solid var(--border);border-radius:9px;padding:17px 10px;text-align:center;font-weight:bold;font-size:14px}
 .domain span{display:block;font-size:24px;margin-bottom:5px}
-.info-section{
- margin-top:42px;
- background:white;
- padding:25px;
- border-radius:12px;
- border:1px solid var(--border);
-}
+.info-section{margin-top:42px;background:white;padding:25px;border-radius:12px;border:1px solid var(--border)}
 .info-section h2{color:var(--navy);margin-bottom:10px}
 .info-section p{color:#526176;font-size:14px}
-.contact-btn{
- display:inline-block;
- background:#20b85a;
- color:white;
- padding:12px 18px;
- border-radius:8px;
- margin-top:15px;
- font-weight:bold;
-}
-.contact-btn:hover{background:#159548}
-footer{
- background:var(--navy);
- color:white;
- text-align:center;
- padding:28px 15px;
- margin-top:40px;
-}
+.contact-btn{display:inline-block;background:#20b85a;color:white;padding:12px 18px;border-radius:8px;margin-top:15px;font-weight:bold}
+footer{background:var(--navy);color:white;text-align:center;padding:28px 15px;margin-top:40px}
 footer p{font-size:13px;color:#c6d5e8}
 footer .footer-logo{color:var(--cyan);font-weight:bold;font-size:20px}
 footer a{color:var(--cyan)}
 @media(max-width:700px){
- header{padding:14px 5%}
- nav{gap:12px}
- nav a{font-size:12px}
- .hero{min-height:260px;padding:40px 6%}
- .news-grid{grid-template-columns:1fr}
- .card img{height:210px}
- .domains{grid-template-columns:repeat(2,1fr)}
- main{padding:25px 13px}
+header{padding:14px 5%}
+nav{gap:12px}
+nav a{font-size:12px}
+.hero{min-height:260px;padding:40px 6%}
+.news-grid{grid-template-columns:1fr}
+.domains{grid-template-columns:repeat(2,1fr)}
+main{padding:25px 13px}
 }
 </style>
 </head>
@@ -257,351 +82,309 @@ footer a{color:var(--cyan)}
 <body>
 
 <header>
- <a href="#accueil" class="logo">JONITA <span>| TECHSPACE</span></a>
- <nav>
-  <a href="#accueil">Accueil</a>
-  <a href="#actualites">Actualités</a>
-  <a href="#domaines">Domaines</a>
-  <a href="#apropos">À propos</a>
-  <a href="#contact">Contact</a>
- </nav>
+<a href="#accueil" class="logo">JONITA <span>| TECHSPACE</span></a>
+<nav>
+<a href="#accueil" data-i18n="home">Accueil</a>
+<a href="#actualites" data-i18n="news">Actualités</a>
+<a href="#domaines" data-i18n="domains">Domaines</a>
+<a href="#apropos" data-i18n="about">À propos</a>
+<a href="#contact" data-i18n="contact">Contact</a>
+<select id="language" aria-label="Language">
+<option value="fr">🇫🇷 Français</option>
+<option value="en">🇬🇧 English</option>
+<option value="mg">🇲🇬 Malagasy</option>
+<option value="zh-CN">🇨🇳 中文</option>
+</select>
+</nav>
 </header>
 
 <section class="hero" id="accueil">
- <div class="hero-content">
-  <div class="hero-label">TECHNOLOGY • SCIENCE • INNOVATION</div>
-  <h1>JONITA | TECHSPACE</h1>
-  <p>Votre Digital Universe — Technologie, innovation, science et actualités numériques.</p>
-  <a class="primary" href="#actualites">Explorer les actualités →</a>
- </div>
+<div class="hero-content">
+<div class="hero-label">TECHNOLOGY • SCIENCE • INNOVATION</div>
+<h1>JONITA | TECHSPACE</h1>
+<p data-i18n="heroText">Votre Digital Universe — Technologie, innovation, science et actualités numériques.</p>
+<a class="primary" href="#actualites" data-i18n="explore">Explorer les actualités →</a>
+</div>
 </section>
 
 <main>
-
 <section id="actualites">
- <div class="section-title">
-  <h2>Dernières actualités</h2>
-  <p>Découvrez les dernières nouvelles du monde technologique.</p>
- </div>
+<div class="section-title">
+<h2 data-i18n="latest">Dernières actualités</h2>
+<p data-i18n="latestText">Découvrez les dernières nouvelles du monde technologique.</p>
+</div>
 
- <div class="toolbar">
-  <input id="search" type="search" placeholder="Rechercher une actualité...">
-  <button id="refresh">↻ Actualiser</button>
- </div>
+<div class="toolbar">
+<input id="search" type="search" data-i18n-placeholder="search">
+<button id="refresh" data-i18n="refresh">↻ Actualiser</button>
+</div>
 
- <div class="status" id="status" aria-live="polite">
-  Chargement des actualités...
- </div>
+<div class="status" id="status" aria-live="polite">Chargement...</div>
 
- <div class="categories" id="categories">
-  <button class="active" data-category="Tout">Tout</button>
-  <button data-category="Technologie">Technologie</button>
-  <button data-category="IA">IA</button>
-  <button data-category="Smartphones">Smartphones</button>
-  <button data-category="Cybersécurité">Cybersécurité</button>
-  <button data-category="Gaming">Gaming</button>
-  <button data-category="Science">Science</button>
-  <button data-category="Espace">Espace</button>
- </div>
+<div class="categories" id="categories">
+<button class="active" data-category="Tout" data-i18n="all">Tout</button>
+<button data-category="Technologie" data-i18n="technology">Technologie</button>
+<button data-category="IA" data-i18n="ai">IA</button>
+<button data-category="Smartphones" data-i18n="smartphones">Smartphones</button>
+<button data-category="Cybersécurité" data-i18n="cyber">Cybersécurité</button>
+<button data-category="Gaming" data-i18n="gaming">Gaming</button>
+<button data-category="Science" data-i18n="science">Science</button>
+<button data-category="Espace" data-i18n="space">Espace</button>
+</div>
 
- <div class="options">
-  <label>
-   <input type="checkbox" id="important">
-   Actualités importantes seulement
-  </label>
-  <label>
-   <input type="checkbox" id="translate">
-   Traduire les titres et résumés en français
-  </label>
- </div>
+<div class="options">
+<label><input type="checkbox" id="important">
+<span data-i18n="important">Actualités importantes seulement</span></label>
+</div>
 
- <div class="news-grid" id="news">
-  <div class="loader">Chargement des articles...</div>
- </div>
+<div class="news-grid" id="news">
+<div class="loader" data-i18n="loading">Chargement des articles...</div>
+</div>
 </section>
 
 <section id="domaines" class="info-section">
- <div class="section-title">
-  <h2>Domaines technologiques</h2>
-  <p>Les secteurs qui façonnent le monde numérique.</p>
- </div>
- <div class="domains">
-  <div class="domain"><span>🤖</span>Intelligence artificielle</div>
-  <div class="domain"><span>📱</span>Smartphones</div>
-  <div class="domain"><span>🔐</span>Cybersécurité</div>
-  <div class="domain"><span>🎮</span>Gaming</div>
-  <div class="domain"><span>💻</span>Informatique</div>
-  <div class="domain"><span>🔬</span>Science</div>
-  <div class="domain"><span>🚀</span>Espace</div>
-  <div class="domain"><span>🌐</span>Innovation</div>
- </div>
+<div class="section-title">
+<h2 data-i18n="domainTitle">Domaines technologiques</h2>
+<p data-i18n="domainText">Les secteurs qui façonnent le monde numérique.</p>
+</div>
+<div class="domains">
+<div class="domain"><span>🤖</span><span data-i18n="aiFull">Intelligence artificielle</span></div>
+<div class="domain"><span>📱</span><span data-i18n="smartphones">Smartphones</span></div>
+<div class="domain"><span>🔐</span><span data-i18n="cyber">Cybersécurité</span></div>
+<div class="domain"><span>🎮</span><span data-i18n="gaming">Gaming</span></div>
+<div class="domain"><span>💻</span><span data-i18n="computing">Informatique</span></div>
+<div class="domain"><span>🔬</span><span data-i18n="science">Science</span></div>
+<div class="domain"><span>🚀</span><span data-i18n="space">Espace</span></div>
+<div class="domain"><span>🌐</span><span data-i18n="innovation">Innovation</span></div>
+</div>
 </section>
 
 <section id="apropos" class="info-section">
- <h2>À propos de JONITA | TECHSPACE</h2>
- <p>
- JONITA | TECHSPACE est un espace consacré à l'actualité technologique,
- à l'intelligence artificielle, aux smartphones, à la cybersécurité,
- au gaming, à la science et aux innovations numériques.
- Notre objectif est de rendre l'information technologique accessible
- et facile à découvrir.
- </p>
+<h2 data-i18n="aboutTitle">À propos de JONITA | TECHSPACE</h2>
+<p data-i18n="aboutText">JONITA | TECHSPACE est un espace consacré à l'actualité technologique, à l'intelligence artificielle, aux smartphones, à la cybersécurité, au gaming, à la science et aux innovations numériques. Notre objectif est de rendre l'information technologique accessible et facile à découvrir.</p>
 </section>
 
 <section id="contact" class="info-section">
- <h2>Contact</h2>
- <p>
- Une question, une suggestion ou une collaboration ?
- Contactez directement JONITA | TECHSPACE sur WhatsApp.
- </p>
- <a class="contact-btn"
- href="https://wa.me/261386723115"
- target="_blank"
- rel="noopener noreferrer">
-  ☎ Contacter sur WhatsApp
- </a>
+<h2 data-i18n="contact">Contact</h2>
+<p data-i18n="contactText">Une question, une suggestion ou une collaboration ? Contactez directement JONITA | TECHSPACE sur WhatsApp.</p>
+<a class="contact-btn" href="https://wa.me/261386723115" target="_blank" rel="noopener noreferrer" data-i18n="whatsapp">☎ Contacter sur WhatsApp</a>
 </section>
-
 </main>
 
 <footer>
- <div class="footer-logo">JONITA | TECHSPACE</div>
- <p>Votre Digital Universe — Technologie • Science • Innovation</p>
- <p>Contact : <a href="https://wa.me/261386723115">WhatsApp</a></p>
- <p style="margin-top:15px">© 2026 JONITA | TECHSPACE. Tous droits réservés.</p>
+<div class="footer-logo">JONITA | TECHSPACE</div>
+<p data-i18n="footerText">Votre Digital Universe — Technologie • Science • Innovation</p>
+<p>Contact : <a href="https://wa.me/261386723115">WhatsApp</a></p>
+<p style="margin-top:15px">© 2026 JONITA | TECHSPACE. <span data-i18n="rights">Tous droits réservés.</span></p>
 </footer>
 
 <script>
-const sources = [
- {name:"The Verge",url:"https://www.theverge.com/rss/index.xml"},
- {name:"Wired",url:"https://www.wired.com/feed/rss"},
- {name:"TechCrunch",url:"https://techcrunch.com/feed/"},
- {name:"BleepingComputer",url:"https://www.bleepingcomputer.com/feed/"},
- {name:"NASA",url:"https://www.nasa.gov/feed/"}
+const translations = {
+fr:{
+home:"Accueil",news:"Actualités",domains:"Domaines",about:"À propos",contact:"Contact",
+heroText:"Votre Digital Universe — Technologie, innovation, science et actualités numériques.",
+explore:"Explorer les actualités →",latest:"Dernières actualités",latestText:"Découvrez les dernières nouvelles du monde technologique.",
+search:"Rechercher une actualité...",refresh:"↻ Actualiser",all:"Tout",technology:"Technologie",ai:"IA",
+smartphones:"Smartphones",cyber:"Cybersécurité",gaming:"Gaming",science:"Science",space:"Espace",
+important:"Actualités importantes seulement",loading:"Chargement des articles...",
+domainTitle:"Domaines technologiques",domainText:"Les secteurs qui façonnent le monde numérique.",
+aiFull:"Intelligence artificielle",computing:"Informatique",innovation:"Innovation",
+aboutTitle:"À propos de JONITA | TECHSPACE",
+aboutText:"JONITA | TECHSPACE est un espace consacré à l'actualité technologique, à l'intelligence artificielle, aux smartphones, à la cybersécurité, au gaming, à la science et aux innovations numériques. Notre objectif est de rendre l'information technologique accessible et facile à découvrir.",
+contactText:"Une question, une suggestion ou une collaboration ? Contactez directement JONITA | TECHSPACE sur WhatsApp.",
+whatsapp:"☎ Contacter sur WhatsApp",footerText:"Votre Digital Universe — Technologie • Science • Innovation",
+rights:"Tous droits réservés.",loaded:"Actualités chargées",sources:"Sources disponibles",none:"Aucune actualité trouvée.",
+error:"Impossible de charger les sources. Vérifiez votre connexion et réessayez.",
+read:"Lire l'actualité →",remember:"À retenir",unknown:"Date inconnue",translating:"Traduction en cours..."
+},
+en:{
+home:"Home",news:"News",domains:"Topics",about:"About",contact:"Contact",
+heroText:"Your Digital Universe — Technology, innovation, science and digital news.",
+explore:"Explore the news →",latest:"Latest news",latestText:"Discover the latest news from the world of technology.",
+search:"Search for news...",refresh:"↻ Refresh",all:"All",technology:"Technology",ai:"AI",
+smartphones:"Smartphones",cyber:"Cybersecurity",gaming:"Gaming",science:"Science",space:"Space",
+important:"Important news only",loading:"Loading articles...",
+domainTitle:"Technology topics",domainText:"The sectors shaping the digital world.",
+aiFull:"Artificial intelligence",computing:"Computing",innovation:"Innovation",
+aboutTitle:"About JONITA | TECHSPACE",
+aboutText:"JONITA | TECHSPACE is a platform dedicated to technology news, artificial intelligence, smartphones, cybersecurity, gaming, science and digital innovation. Our goal is to make technology information accessible and easy to discover.",
+contactText:"Have a question, suggestion or collaboration idea? Contact JONITA | TECHSPACE directly on WhatsApp.",
+whatsapp:"☎ Contact on WhatsApp",footerText:"Your Digital Universe — Technology • Science • Innovation",
+rights:"All rights reserved.",loaded:"News loaded",sources:"Available sources",none:"No news found.",
+error:"Unable to load sources. Check your connection and try again.",
+read:"Read the news →",remember:"Important",unknown:"Unknown date",translating:"Translating..."
+},
+mg:{
+home:"Fandraisana",news:"Vaovao",domains:"Sokajy",about:"Momba anay",contact:"Fifandraisana",
+heroText:"Izao tontolo nomerika izao — Teknolojia, fanavaozana, siansa ary vaovao nomerika.",
+explore:"Hijery ny vaovao →",latest:"Vaovao farany",latestText:"Fantaro ny vaovao farany momba ny teknolojia.",
+search:"Hikaroka vaovao...",refresh:"↻ Havaozy",all:"Rehetra",technology:"Teknolojia",ai:"Faharanitan-tsaina artifisialy",
+smartphones:"Finday avo lenta",cyber:"Fiarovana an-tserasera",gaming:"Lalao",science:"Siansa",space:"Habakabaka",
+important:"Vaovao manan-danja ihany",loading:"Maka ireo lahatsoratra...",
+domainTitle:"Sehatry ny teknolojia",domainText:"Ireo sehatra mamolavola ny tontolo nomerika.",
+aiFull:"Faharanitan-tsaina artifisialy",computing:"Solosaina",innovation:"Fanavaozana",
+aboutTitle:"Momba ny JONITA | TECHSPACE",
+aboutText:"JONITA | TECHSPACE dia sehatra natokana ho an'ny vaovao momba ny teknolojia, ny faharanitan-tsaina artifisialy, ny finday, ny fiarovana an-tserasera, ny lalao, ny siansa ary ny fanavaozana nomerika. Ny tanjonay dia ny hahatonga ny vaovao momba ny teknolojia ho mora azo.",
+contactText:"Manana fanontaniana na soso-kevitra ve ianao? Mifandraisa mivantana amin'ny JONITA | TECHSPACE amin'ny WhatsApp.",
+whatsapp:"☎ Hifandray amin'ny WhatsApp",footerText:"Izao tontolo nomerika izao — Teknolojia • Siansa • Fanavaozana",
+rights:"Zo rehetra voatokana.",loaded:"Voaray ny vaovao",sources:"Loharano azo ampiasaina",none:"Tsy nahitana vaovao.",
+error:"Tsy afaka naka vaovao. Jereo ny fifandraisana Internet-nao.",
+read:"Hamaky ny vaovao →",remember:"Zava-dehibe",unknown:"Tsy fantatra ny daty",translating:"Mandika teny..."
+},
+"zh-CN":{
+home:"首页",news:"新闻",domains:"领域",about:"关于我们",contact:"联系",
+heroText:"您的数字宇宙 — 科技、创新、科学与数字新闻。",
+explore:"探索新闻 →",latest:"最新新闻",latestText:"了解科技世界的最新动态。",
+search:"搜索新闻...",refresh:"↻ 刷新",all:"全部",technology:"科技",ai:"人工智能",
+smartphones:"智能手机",cyber:"网络安全",gaming:"游戏",science:"科学",space:"太空",
+important:"仅显示重要新闻",loading:"正在加载文章...",
+domainTitle:"科技领域",domainText:"塑造数字世界的行业。",
+aiFull:"人工智能",computing:"计算机",innovation:"创新",
+aboutTitle:"关于 JONITA | TECHSPACE",
+aboutText:"JONITA | TECHSPACE 是一个专注于科技新闻、人工智能、智能手机、网络安全、游戏、科学和数字创新的平台。我们的目标是让科技信息更容易获取和理解。",
+contactText:"有问题、建议或合作意向？请通过 WhatsApp 直接联系 JONITA | TECHSPACE。",
+whatsapp:"☎ 通过 WhatsApp 联系",footerText:"您的数字宇宙 — 科技 • 科学 • 创新",
+rights:"版权所有。",loaded:"新闻已加载",sources:"可用来源",none:"没有找到新闻。",
+error:"无法加载新闻来源。请检查网络连接后重试。",
+read:"阅读新闻 →",remember:"重要",unknown:"日期未知",translating:"正在翻译..."
+}
+};
+
+const sources=[
+{name:"The Verge",url:"https://www.theverge.com/rss/index.xml"},
+{name:"Wired",url:"https://www.wired.com/feed/rss"},
+{name:"TechCrunch",url:"https://techcrunch.com/feed/"},
+{name:"BleepingComputer",url:"https://www.bleepingcomputer.com/feed/"},
+{name:"NASA",url:"https://www.nasa.gov/feed/"}
 ];
 
 let articles=[];
 let selectedCategory="Tout";
-let translating=false;
+let currentLanguage="fr";
 let translationCache=new Map();
 
 const news=document.getElementById("news");
 const statusText=document.getElementById("status");
 const searchInput=document.getElementById("search");
 
+function t(key){
+return translations[currentLanguage][key] || translations.fr[key] || key;
+}
+
+function applyLanguage(){
+document.documentElement.lang=currentLanguage;
+document.querySelectorAll("[data-i18n]").forEach(el=>{
+const key=el.dataset.i18n;
+if(translations[currentLanguage][key])el.textContent=t(key);
+});
+document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>{
+el.placeholder=t(el.dataset.i18nPlaceholder);
+});
+document.querySelectorAll("#categories button").forEach(btn=>{
+const key={
+"Tout":"all","Technologie":"technology","IA":"ai",
+"Smartphones":"smartphones","Cybersécurité":"cyber",
+"Gaming":"gaming","Science":"science","Espace":"space"
+}[btn.dataset.category];
+if(key)btn.textContent=t(key);
+});
+renderNews();
+}
+
 function escapeHTML(value){
- return String(value||"").replace(/[&<>"']/g,char=>({
-  "&":"&amp;","<":"&lt;",">":"&gt;",
-  '"':"&quot;","'":"&#39;"
- }[char]));
+return String(value||"").replace(/[&<>"']/g,char=>({
+"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+}[char]));
 }
 
 function cleanText(value){
- const div=document.createElement("div");
- div.innerHTML=value||"";
- return (div.textContent||div.innerText||"")
-  .replace(/\s+/g," ").trim();
+const div=document.createElement("div");
+div.innerHTML=value||"";
+return (div.textContent||div.innerText||"").replace(/\s+/g," ").trim();
 }
 
 function getImage(item){
- if(item.thumbnail)return item.thumbnail;
- if(item.enclosure && item.enclosure.link)return item.enclosure.link;
- const html=item.content||item.description||"";
- const match=html.match(/<img[^>]+src=["']([^"']+)["']/i);
- return match?match[1]:"";
+if(item.thumbnail)return item.thumbnail;
+if(item.enclosure&&item.enclosure.link)return item.enclosure.link;
+const html=item.content||item.description||"";
+const match=html.match(/<img[^>]+src=["']([^"']+)["']/i);
+return match?match[1]:"";
 }
 
 function categoryFor(item,source){
- const text=(item.title+" "+(item.description||"")+" "+source).toLowerCase();
-
- if(/nasa|space|satellite|planet|mars|rocket|astronaut|espace/.test(text))
-  return "Espace";
- if(/artificial intelligence|artificial-intelligence|\bai\b|chatgpt|openai|machine learning|robot/.test(text))
-  return "IA";
- if(/cyber|hack|security|malware|ransomware|privacy|breach/.test(text))
-  return "Cybersécurité";
- if(/iphone|android|smartphone|samsung|pixel|mobile phone/.test(text))
-  return "Smartphones";
- if(/gaming|game|playstation|xbox|nintendo|video game/.test(text))
-  return "Gaming";
- if(/science|research|scientist|biology|physics|discovery/.test(text))
-  return "Science";
- return "Technologie";
+const text=(item.title+" "+(item.description||"")+" "+source).toLowerCase();
+if(/nasa|space|satellite|planet|mars|rocket|astronaut|espace/.test(text))return "Espace";
+if(/artificial intelligence|artificial-intelligence|\bai\b|chatgpt|openai|machine learning|robot/.test(text))return "IA";
+if(/cyber|hack|security|malware|ransomware|privacy|breach/.test(text))return "Cybersécurité";
+if(/iphone|android|smartphone|samsung|pixel|mobile phone/.test(text))return "Smartphones";
+if(/gaming|game|playstation|xbox|nintendo|video game/.test(text))return "Gaming";
+if(/science|research|scientist|biology|physics|discovery/.test(text))return "Science";
+return "Technologie";
 }
 
 function isImportant(item){
- const text=(item.title+" "+(item.description||"")).toLowerCase();
- return /launch|announces|announced|major|breakthrough|security|critical|update|new model|research|discovery|lancement|annonce|innovation|important|urgent/.test(text);
+const text=(item.title+" "+(item.description||"")).toLowerCase();
+return /launch|announces|announced|major|breakthrough|security|critical|update|new model|research|discovery|lancement|annonce|innovation|important|urgent/.test(text);
 }
 
 function makeSummary(description){
- const text=cleanText(description);
- if(!text)return "Découvrez cette actualité technologique et consultez l'article complet.";
- const sentences=text.match(/[^.!?]+[.!?]+/g)||[text];
- return sentences.slice(0,2).join(" ").slice(0,360);
+const text=cleanText(description);
+if(!text)return "Discover this technology story and read the full article.";
+const sentences=text.match(/[^.!?]+[.!?]+/g)||[text];
+return sentences.slice(0,2).join(" ").slice(0,360);
 }
 
 async function loadSource(source){
- const endpoint="https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent(source.url);
- const response=await fetch(endpoint);
- if(!response.ok)throw new Error("Source inaccessible");
- const data=await response.json();
- if(data.status!=="ok")throw new Error("Flux indisponible");
-
- return (data.items||[]).map(item=>({
-  title:cleanText(item.title),
-  description:makeSummary(item.description||item.content),
-  image:getImage(item),
-  link:item.link,
-  date:item.pubDate,
-  source:source.name,
-  category:categoryFor(item,source.name),
-  important:isImportant(item)
- })).filter(item=>item.title&&item.link);
+const endpoint="https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent(source.url);
+const response=await fetch(endpoint);
+if(!response.ok)throw new Error("Source inaccessible");
+const data=await response.json();
+if(data.status!=="ok")throw new Error("Flux indisponible");
+return (data.items||[]).map(item=>({
+title:cleanText(item.title),
+description:makeSummary(item.description||item.content),
+image:getImage(item),
+link:item.link,
+date:item.pubDate,
+source:source.name,
+category:categoryFor(item,source.name),
+important:isImportant(item)
+})).filter(item=>item.title&&item.link);
 }
 
 async function loadNews(){
- const refresh=document.getElementById("refresh");
- refresh.disabled=true;
- refresh.textContent="Chargement...";
- statusText.textContent="Chargement des sources...";
- news.innerHTML='<div class="loader">Chargement des actualités...</div>';
+const refresh=document.getElementById("refresh");
+refresh.disabled=true;
+refresh.textContent=t("loading");
+statusText.textContent=t("loading");
+news.innerHTML='<div class="loader">'+t("loading")+'</div>';
 
- const results=await Promise.allSettled(sources.map(loadSource));
- const successful=results.filter(r=>r.status==="fulfilled").length;
+const results=await Promise.allSettled(sources.map(loadSource));
+const successful=results.filter(r=>r.status==="fulfilled").length;
+articles=results.filter(r=>r.status==="fulfilled").flatMap(r=>r.value);
 
- articles=results
-  .filter(r=>r.status==="fulfilled")
-  .flatMap(r=>r.value);
+const unique=new Map();
+articles.forEach(item=>{if(!unique.has(item.link))unique.set(item.link,item)});
+articles=Array.from(unique.values());
+articles.sort((a,b)=>new Date(b.date)-new Date(a.date));
 
- const unique=new Map();
- articles.forEach(item=>{
-  if(!unique.has(item.link))unique.set(item.link,item);
- });
- articles=Array.from(unique.values());
+statusText.textContent=successful===0?t("error"):
+t("loaded")+": "+articles.length+" | "+t("sources")+": "+successful+"/"+sources.length;
 
- articles.sort((a,b)=>new Date(b.date)-new Date(a.date));
-
- statusText.textContent=
-  "Actualités chargées : "+articles.length+
-  " articles | Sources disponibles : "+successful+"/"+sources.length;
-
- if(successful===0){
-  statusText.textContent="Impossible de charger les sources. Vérifiez votre connexion et réessayez.";
- }
- renderNews();
-
- refresh.disabled=false;
- refresh.textContent="↻ Actualiser";
+renderNews();
+refresh.disabled=false;
+refresh.textContent=t("refresh");
 }
 
 async function translateText(text){
- if(translationCache.has(text))return translationCache.get(text);
+const key=currentLanguage+"|"+text;
+if(translationCache.has(key))return translationCache.get(key);
+if(currentLanguage==="fr")return text;
 
- try{
-  const url="https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=fr&dt=t&q="+encodeURIComponent(text);
-  const response=await fetch(url);
-  if(!response.ok)throw new Error("Translation unavailable");
-  const data=await response.json();
-  const result=(data[0]||[]).map(part=>part[0]).join("")||text;
-  translationCache.set(text,result);
-  return result;
- }catch(error){
-  return text;
- }
-}
-
-async function renderNews(){
- const query=searchInput.value.toLowerCase().trim();
- const onlyImportant=document.getElementById("important").checked;
-
- let filtered=articles.filter(item=>{
-  const matchCategory=selectedCategory==="Tout"||item.category===selectedCategory;
-  const matchSearch=(item.title+" "+item.description+" "+item.source+" "+item.category).toLowerCase().includes(query);
-  const matchImportant=!onlyImportant||item.important;
-  return matchCategory&&matchSearch&&matchImportant;
- });
-
- if(!filtered.length){
-  news.innerHTML='<div class="empty">Aucune actualité trouvée. Essayez une autre recherche ou catégorie.</div>';
-  return;
- }
-
- news.innerHTML="";
-
- for(const item of filtered){
-  const date=new Date(item.date);
-  const dateText=isNaN(date)?"Date inconnue":date.toLocaleString("fr-FR");
-
-  let title=item.title;
-  let description=item.description;
-
-  if(translating){
-   [title,description]=await Promise.all([
-    translateText(item.title),
-    translateText(item.description)
-   ]);
-  }
-
-  const card=document.createElement("article");
-  card.className="card";
-
-  const image=document.createElement("img");
-  image.src=item.image||"https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80";
-  image.alt="Illustration de "+item.category;
-  image.loading="lazy";
-  image.onerror=()=>{image.style.display="none"};
-
-  const body=document.createElement("div");
-  body.className="card-body";
-  body.innerHTML=`
-   <div class="meta">
-    <span class="tag">${escapeHTML(item.category)}</span>
-    <span>${escapeHTML(item.source)}</span>
-   </div>
-   <h3>${escapeHTML(title)}</h3>
-   <p>${escapeHTML(description)}</p>
-   <div class="meta" style="margin-top:12px">
-    <span>${escapeHTML(dateText)}</span>
-    ${item.important?'<span class="tag">À retenir</span>':""}
-   </div>
-   <a class="read-link" href="${escapeHTML(item.link)}" target="_blank" rel="noopener noreferrer">Lire l'actualité →</a>
-  `;
-
-  card.append(image,body);
-  news.appendChild(card);
- }
-}
-
-document.getElementById("refresh").addEventListener("click",loadNews);
-
-searchInput.addEventListener("input",()=>{
- renderNews();
-});
-
-document.getElementById("important").addEventListener("change",renderNews);
-
-document.getElementById("translate").addEventListener("change",async event=>{
- translating=event.target.checked;
- news.innerHTML='<div class="loader">Préparation de la traduction...</div>';
- await renderNews();
-});
-
-document.getElementById("categories").addEventListener("click",event=>{
- const button=event.target.closest("button");
- if(!button)return;
-
- document.querySelectorAll("#categories button").forEach(btn=>{
-  btn.classList.remove("active");
- });
- button.classList.add("active");
- selectedCategory=button.dataset.category;
- renderNews();
-});
-
-loadNews();
-</script>
-
-</body>
-    </html>
-    
+try{
+const url="https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl="+currentLanguage+"&dt=t&q="+encodeURIComponent(text);
+const response=await fetch(url);
+if(!response.ok)throw new Error("Translation unavailable");
+const data=await response.json();
+const result=(data[0]||[]).map(part=>part[0]).join("")||text;
+translationCache.set(key,re
