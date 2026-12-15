@@ -1,21 +1,42 @@
 
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#07152d">
-<title>JONITA | TECHSPACE</title>
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f3f6fb;color:#17243b}
-header{background:#07152d;color:white;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
-.logo{font-size:22px;font-weight:800;color:#43c5ff}
-.logo span{color:white}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
-select,input{padding:11px;border:1px solid #ccd5e2;border-radius:7px}
-.hero{min-height:310px;padding:65px 7%;color:white;background:linear-gradient(90deg,#06152df2,#06152d55),url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=85') center/cover}
+.hero{
+  min-height:240px;
+  padding:45px 7%;
+  background:#ffffff;
+  color:#10294c;
+  display:flex;
+  align-items:center;
+}
+.hero-content{
+  max-width:850px;
+}
+.hero-label{
+  color:#0879c9;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+.hero h1{
+  font-size:38px;
+  margin:16px 0 10px;
+}
+.hero h1 span{
+  color:#0879c9;
+}
+.hero p{
+  font-size:19px;
+  color:#59677b;
+}
+.hero-button{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 20px;
+  background:#0879c9;
+  color:white;
+  text-decoration:none;
+  border-radius:7px;
+}
+
 .hero h1{font-size:38px;margin:20px 0 12px}
 .hero p{max-width:600px;line-height:1.7}
 .hero small{display:inline-block;margin-top:20px;color:#70d4ff}
@@ -83,6 +104,14 @@ footer{background:#07152d;color:white;text-align:center;padding:25px;margin-top:
 </header>
 
 <section class="hero" id="home">
+  <div class="hero-content">
+    <span class="hero-label">TECHNOLOGY • SCIENCE • INNOVATION</span>
+    <h1>JONITA <span>| TECHSPACE</span></h1>
+    <p>Your Digital Universe</p>
+    <a href="#news" class="hero-button">Explore Latest News →</a>
+  </div>
+</section>
+ 
  <h1>JONITA | TECHSPACE</h1>
  <p data-i="tagline">Your Digital Universe — Technologie, innovation, science et actualités numériques.</p>
  <small>TECHNOLOGY · SCIENCE · INNOVATION</small>
